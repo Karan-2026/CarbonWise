@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  
+  --color-brand-primary: #2E7D32;
+  --color-brand-secondary: #66BB6A;
+  --color-brand-accent: #A5D6A7;
+  --color-brand-bg: #F8FFF8;
+  --color-brand-dark: #1E3822;
+}
+
+/* Base custom styles for high rendering efficiency and beautiful accessibility */
+body {
+  font-family: var(--font-sans);
+  background-color: #f3f6f3;
+  color: #132415;
+  overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Elegant dark mode body override */
+.dark body {
+  background-color: #070d08;
+  color: #f0fdf4;
+}
+
+/* Custom styles for accessible interactive outline frames */
+*:focus-visible {
+  outline: 3px solid var(--color-brand-primary);
+  outline-offset: 2px;
+}
+
+/* Hide scrollbar for neat presentation lists but maintain standard scrolling mechanics */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Beautiful custom subtle animations */
+@keyframes spin-slow {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+.animate-spin-slow {
+  animation: spin-slow 3s linear infinite;
+}
+
+/* Custom utility style for screen reader skips */
+.skip-to-content {
+  position: absolute;
+  left: -9999px;
+  z-index: 999;
+  padding: 1rem;
+  background: white;
+  color: #2E7D32;
+  font-weight: bold;
+}
+.skip-to-content:focus {
+  left: 10px;
+  top: 10px;
+}

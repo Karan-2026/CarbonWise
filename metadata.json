@@ -1,0 +1,6 @@
+{
+  "name": "CarbonWise AI",
+  "description": "An intelligent, full-stack application designed to help individuals understand, track, and reduce their carbon footprint through personalized energy, travel, diet calculations, sustainable challenges, and an AI-powered conversational sustainability coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
